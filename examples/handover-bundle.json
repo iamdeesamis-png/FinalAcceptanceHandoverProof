@@ -1,0 +1,44 @@
+{
+  "acceptance_claimed": false,
+  "closure_basis": "local evidence integrity only",
+  "david_acceptance": false,
+  "evidence_complete": true,
+  "format": "SYNTHETIC-HANDOVER/1",
+  "human_acceptance": "NOT_PROVIDED",
+  "real_keys_or_signatures_used": false,
+  "synthetic_checklist": "PASS",
+  "upstream": [
+    {
+      "manifest": "PASS",
+      "manifest_files": 10,
+      "repository": "ConsentScopeExpiryRevocationProof",
+      "test_evidence_sha256": "dc310b5a2c7e412281d4962300625a5bc140939fe6929ba1a54e6f01ce4d5afc",
+      "test_result": "PASS",
+      "tests": 10
+    },
+    {
+      "manifest": "PASS",
+      "manifest_files": 10,
+      "repository": "DelegatedAuthorityLimitProof",
+      "test_evidence_sha256": "7a27926a39e0770a1c6cf7563499fb42e16189f0feb114d8221f86e70ee9ce11",
+      "test_result": "PASS",
+      "tests": 12
+    },
+    {
+      "manifest": "PASS",
+      "manifest_files": 10,
+      "repository": "TamperEvidentAuditExportProof",
+      "test_evidence_sha256": "57b2cfbd906504ca3725208e4ec3c2c1447beb7d9fd3b418603520cede29f71f",
+      "test_result": "PASS",
+      "tests": 12
+    },
+    {
+      "manifest": "PASS",
+      "manifest_files": 10,
+      "repository": "RecoveryRotationApprovalGateProof",
+      "test_evidence_sha256": "f6463ed8864bcdafd2550b776a148a15b2667c771e761b9beedfd44e6a9407f1",
+      "test_result": "PASS",
+      "tests": 13
+    }
+  ]
+}

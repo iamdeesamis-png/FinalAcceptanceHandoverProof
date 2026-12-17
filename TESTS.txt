@@ -1,0 +1,6 @@
+Repo50 test evidence
+Command: .ci/run-tests.sh
+Result: PASS — 10/10 tests; compileall PASS.
+Coverage: all-four upstream completeness; missing upstream; altered file; missing manifest; missing/failed test evidence; manifest mismatch; synthetic-only acceptance fields; test count reporting.
+Actual upstream verification: Repo46–49 manifests and TESTS.txt evidence read-only verified before bundle generation.
+Human/David acceptance: NOT_PROVIDED; no approval or signature created or inferred.

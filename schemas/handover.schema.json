@@ -1,0 +1,1 @@
+{"type":"object","required":["format","upstream","evidence_complete","synthetic_checklist","human_acceptance","david_acceptance","acceptance_claimed"],"properties":{"format":{"const":"SYNTHETIC-HANDOVER/1"},"human_acceptance":{"const":"NOT_PROVIDED"},"david_acceptance":{"const":false},"acceptance_claimed":{"const":false}}}
